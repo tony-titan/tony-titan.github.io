@@ -1,0 +1,27 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "63CXNH5A8V.com.anthonylundberg.openvision",
+          "MU433M4TKU.com.anthonylundberg.openvision"
+        ],
+        "components": [
+          {
+            "/": "/openvision",
+            "comment": "OpenVision Meta Wearables callback"
+          },
+          {
+            "/": "/openvision/",
+            "comment": "OpenVision Meta Wearables callback slash"
+          },
+          {
+            "/": "/openvision/*",
+            "comment": "OpenVision Meta Wearables callback paths"
+          }
+        ]
+      }
+    ]
+  }
+}
